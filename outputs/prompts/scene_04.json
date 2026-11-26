@@ -1,0 +1,16 @@
+{
+  "shot_id": "scene_04",
+  "character_ids": [
+    "child"
+  ],
+  "seed": 4204,
+  "motion_type": "pan_right",
+  "duration_seconds": 6,
+  "purpose": "Connect the steaming coffee tray with the child turning toward the doorway in anticipation.",
+  "image_prompt": "Medium shot inside the warm Ethiopian home showing the steaming traditional coffee tray in the foreground while the same fictional Ethiopian child in a yellow shirt and dark trousers watches the front doorway with eager anticipation. Soft golden-hour light, consistent character design.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Connect the steaming coffee tray with the child turning toward the doorway in anticipation.\n\nOriginal image prompt: Medium shot inside the warm Ethiopian home showing the steaming traditional coffee tray in the foreground while the same fictional Ethiopian child in a yellow shirt and dark trousers watches the front doorway with eager anticipation. Soft golden-hour light, consistent character design.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Slow pan from the steaming coffee tray toward the child looking expectantly at the doorway.",
+  "narration": "ልጁም አባቱን በጉጉት ይጠብቃል።",
+  "subtitle_en": "while the child eagerly waits for father.",
+  "music_cue": "Gentle string motif builds quiet expectation."
+}

@@ -1,0 +1,66 @@
+{
+  "scene_01": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 399771.63,
+    "gpu_minutes": 6.6629,
+    "seed": 4201,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_02": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 388031.77,
+    "gpu_minutes": 6.4672,
+    "seed": 4202,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_03": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 392742.94,
+    "gpu_minutes": 6.5457,
+    "seed": 4203,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_04": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 388042.46,
+    "gpu_minutes": 6.4674,
+    "seed": 4204,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_05": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 390364.78,
+    "gpu_minutes": 6.5061,
+    "seed": 4205,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_06": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 386834.44,
+    "gpu_minutes": 6.4472,
+    "seed": 4206,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_07": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 390175.82,
+    "gpu_minutes": 6.5029,
+    "seed": 4207,
+    "size": "832x480",
+    "num_frames": 49
+  },
+  "scene_08": {
+    "model": "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+    "latency_ms": 383883.15,
+    "gpu_minutes": 6.3981,
+    "seed": 4208,
+    "size": "832x480",
+    "num_frames": 49
+  }
+}

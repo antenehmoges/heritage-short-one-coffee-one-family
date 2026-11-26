@@ -1,0 +1,14 @@
+{
+  "shot_id": "scene_01",
+  "character_ids": [],
+  "seed": 4201,
+  "motion_type": "pan_right",
+  "duration_seconds": 6,
+  "purpose": "Introduce the family home and establish a warm, peaceful Ethiopian evening.",
+  "image_prompt": "Wide cinematic establishing shot of a modest, welcoming Ethiopian family home at sunset. Warm golden light enters through the windows. A traditional coffee set is visible inside. Peaceful atmosphere, earthy colors, detailed environment. No text, no watermark.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nShot purpose: Introduce the family home and establish a warm, peaceful Ethiopian evening.\n\nOriginal image prompt: Wide cinematic establishing shot of a modest, welcoming Ethiopian family home at sunset. Warm golden light enters through the windows. A traditional coffee set is visible inside. Peaceful atmosphere, earthy colors, detailed environment. No text, no watermark.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Slow cinematic push toward the warmly lit family home as the evening light gently changes.",
+  "narration": "ቤተሰብ የሕይወታችን መሠረት ነው።",
+  "subtitle_en": "Family is the foundation of our lives.",
+  "music_cue": "Gentle Ethiopian-inspired instrumental music begins softly."
+}

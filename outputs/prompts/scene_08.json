@@ -1,0 +1,18 @@
+{
+  "shot_id": "scene_08",
+  "character_ids": [
+    "father",
+    "mother",
+    "child"
+  ],
+  "seed": 4208,
+  "motion_type": "zoom_out",
+  "duration_seconds": 9,
+  "purpose": "Deliver the central message through a peaceful final family moment.",
+  "image_prompt": "A beautiful cinematic close-up of the same fictional Ethiopian family sitting close together after their coffee ceremony. The child smiles between both parents. Warm soft light, intimate expressions, peaceful atmosphere, consistent character appearance, composition with clean space for a closing title.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Deliver the central message through a peaceful final family moment.\n\nOriginal image prompt: A beautiful cinematic close-up of the same fictional Ethiopian family sitting close together after their coffee ceremony. The child smiles between both parents. Warm soft light, intimate expressions, peaceful atmosphere, consistent character appearance, composition with clean space for a closing title.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Slow gentle zoom out as the family shares a peaceful moment. Fade gradually to black.",
+  "narration": "ምክንያቱም ቤተሰብ ማለት አብሮ መኖር ብቻ ሳይሆን፣ እርስ በርስ ጊዜ መስጠት ነው።",
+  "subtitle_en": "Because family is not only living together, it is giving time to one another.",
+  "music_cue": "Music gently fades out, leaving a peaceful emotional ending."
+}

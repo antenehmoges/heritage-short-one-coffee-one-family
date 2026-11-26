@@ -1,0 +1,42 @@
+{
+  "scene_01": {
+    "hash": "7bd324b42448476a227e1d1a9d0a96b9215cf052a0a6b37dccf36027b0fd8cca",
+    "output": "outputs\\audio\\narration\\scene_01.wav",
+    "updated_at": "2026-11-26T12:53:57.630199+00:00"
+  },
+  "scene_02": {
+    "hash": "47a94200ad17916297e9e7cfe0e34e7a67ba63b0a61e2bd23b066e59eb54ad0b",
+    "output": "outputs\\audio\\narration\\scene_02.wav",
+    "updated_at": "2026-11-26T12:54:02.434180+00:00"
+  },
+  "scene_03": {
+    "hash": "106a8b50ff0e76a4b057404525c2d9a48d1b49a7aff18db90aab470c257b6e9e",
+    "output": "outputs\\audio\\narration\\scene_03.wav",
+    "updated_at": "2026-11-26T12:54:11.751687+00:00"
+  },
+  "scene_04": {
+    "hash": "31320789516ae8f6af919324eb2e924a2ecbaac6a05ca7af19900fbded1a4447",
+    "output": "outputs\\audio\\narration\\scene_04.wav",
+    "updated_at": "2026-11-26T12:54:15.062385+00:00"
+  },
+  "scene_05": {
+    "hash": "5b47acdc27e9a24e12e6052a068c5b7630306367c3dcb8d3e0d6c19e1fc5bce5",
+    "output": "outputs\\audio\\narration\\scene_05.wav",
+    "updated_at": "2026-11-26T12:54:22.017614+00:00"
+  },
+  "scene_06": {
+    "hash": "5732ae82886c6a9711c7e21ba0a571b8b95933d9b840df8679f2dd215e1541b7",
+    "output": "outputs\\audio\\narration\\scene_06.wav",
+    "updated_at": "2026-11-26T12:54:24.887953+00:00"
+  },
+  "scene_07": {
+    "hash": "ca36f99626035a6d7436694757aa24e189f677fba046c9fbc7359f9d2a0f23fc",
+    "output": "outputs\\audio\\narration\\scene_07.wav",
+    "updated_at": "2026-11-26T12:54:27.664640+00:00"
+  },
+  "scene_08": {
+    "hash": "c960fb61e94e5d2c6a118d5428cda50586408c43caae5ba5f0e326120241ee29",
+    "output": "outputs\\audio\\narration\\scene_08.wav",
+    "updated_at": "2026-11-26T12:54:33.490429+00:00"
+  }
+}

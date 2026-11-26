@@ -1,0 +1,24 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Keep backups, handoff bundles, and root duplicate copies local
+/backups/
+/gpu_outputs/
+/candidates/
+/keyframes/
+*.zip
+/outputs/video/frames_verify/

@@ -1,0 +1,136 @@
+[
+  {
+    "shot_id": "scene_01",
+    "character_ids": [],
+    "seed": 4201,
+    "motion_type": "pan_right",
+    "duration_seconds": 6,
+    "purpose": "Introduce the family home and establish a warm, peaceful Ethiopian evening.",
+    "image_prompt": "Wide cinematic establishing shot of a modest, welcoming Ethiopian family home at sunset. Warm golden light enters through the windows. A traditional coffee set is visible inside. Peaceful atmosphere, earthy colors, detailed environment. No text, no watermark.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nShot purpose: Introduce the family home and establish a warm, peaceful Ethiopian evening.\n\nOriginal image prompt: Wide cinematic establishing shot of a modest, welcoming Ethiopian family home at sunset. Warm golden light enters through the windows. A traditional coffee set is visible inside. Peaceful atmosphere, earthy colors, detailed environment. No text, no watermark.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Slow cinematic push toward the warmly lit family home as the evening light gently changes.",
+    "narration": "ቤተሰብ የሕይወታችን መሠረት ነው።",
+    "subtitle_en": "Family is the foundation of our lives.",
+    "music_cue": "Gentle Ethiopian-inspired instrumental music begins softly."
+  },
+  {
+    "shot_id": "scene_02",
+    "character_ids": [
+      "child"
+    ],
+    "seed": 4202,
+    "motion_type": "push_in",
+    "duration_seconds": 9,
+    "purpose": "Show the child's anticipation while waiting by the window for the father.",
+    "image_prompt": "The same fictional Ethiopian child, around eight years old, wearing a yellow shirt, looking through the window of the same family home toward the street at sunset. A quiet expression of anticipation. Warm cinematic lighting, consistent character design.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Show the child's anticipation while waiting by the window for the father.\n\nOriginal image prompt: The same fictional Ethiopian child, around eight years old, wearing a yellow shirt, looking through the window of the same family home toward the street at sunset. A quiet expression of anticipation. Warm cinematic lighting, consistent character design.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Slow camera movement toward the child's face as the child looks outside and waits.",
+    "narration": "ቀኑ ሲያልቅ ሁላችንም አንድ የምንጠብቀው ነገር አለ፤ የምንወዳቸውን ሰዎች ማግኘት።",
+    "subtitle_en": "When the day ends, we all wait for one thing: to be with those we love.",
+    "music_cue": "Soft piano and gentle traditional string textures continue."
+  },
+  {
+    "shot_id": "scene_03",
+    "character_ids": [
+      "mother"
+    ],
+    "seed": 4203,
+    "motion_type": "pan_left",
+    "duration_seconds": 6,
+    "purpose": "Show the mother preparing coffee in a jebena as an expression of love and family tradition.",
+    "image_prompt": "The same fictional Ethiopian mother in a white habesha kemis and netela carefully preparing traditional Ethiopian coffee in a jebena. Small coffee cups are arranged on a traditional serving tray. Warm home interior, subtle coffee steam, cinematic close-up, consistent character appearance.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\n\nShot purpose: Show the mother preparing coffee in a jebena as an expression of love and family tradition.\n\nOriginal image prompt: The same fictional Ethiopian mother in a white habesha kemis and netela carefully preparing traditional Ethiopian coffee in a jebena. Small coffee cups are arranged on a traditional serving tray. Warm home interior, subtle coffee steam, cinematic close-up, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Gentle camera pan across the coffee cups toward the mother pouring coffee, with steam rising naturally.",
+    "narration": "እናት ቡናውን ታዘጋጃለች፤",
+    "subtitle_en": "Mother carefully prepares the traditional coffee,",
+    "music_cue": "Introduce a soft traditional Ethiopian instrumental texture."
+  },
+  {
+    "shot_id": "scene_04",
+    "character_ids": [
+      "child"
+    ],
+    "seed": 4204,
+    "motion_type": "pan_right",
+    "duration_seconds": 6,
+    "purpose": "Connect the steaming coffee tray with the child turning toward the doorway in anticipation.",
+    "image_prompt": "Medium shot inside the warm Ethiopian home showing the steaming traditional coffee tray in the foreground while the same fictional Ethiopian child in a yellow shirt and dark trousers watches the front doorway with eager anticipation. Soft golden-hour light, consistent character design.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Connect the steaming coffee tray with the child turning toward the doorway in anticipation.\n\nOriginal image prompt: Medium shot inside the warm Ethiopian home showing the steaming traditional coffee tray in the foreground while the same fictional Ethiopian child in a yellow shirt and dark trousers watches the front doorway with eager anticipation. Soft golden-hour light, consistent character design.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Slow pan from the steaming coffee tray toward the child looking expectantly at the doorway.",
+    "narration": "ልጁም አባቱን በጉጉት ይጠብቃል።",
+    "subtitle_en": "while the child eagerly waits for father.",
+    "music_cue": "Gentle string motif builds quiet expectation."
+  },
+  {
+    "shot_id": "scene_05",
+    "character_ids": [
+      "father",
+      "mother",
+      "child"
+    ],
+    "seed": 4205,
+    "motion_type": "push_in",
+    "duration_seconds": 8,
+    "purpose": "Create the emotional turning point when the father returns home.",
+    "image_prompt": "The same fictional Ethiopian father with short black hair and a neatly trimmed beard arrives at the doorway of the family home wearing a light-colored shirt and dark trousers. His child runs toward him with excitement. The mother smiles warmly in the background. Golden indoor lighting, emotional cinematic composition, consistent characters.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Create the emotional turning point when the father returns home.\n\nOriginal image prompt: The same fictional Ethiopian father with short black hair and a neatly trimmed beard arrives at the doorway of the family home wearing a light-colored shirt and dark trousers. His child runs toward him with excitement. The mother smiles warmly in the background. Golden indoor lighting, emotional cinematic composition, consistent characters.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "The child runs toward the father and embraces him. The camera gently moves closer to capture their reunion.",
+    "narration": "በመጨረሻ አባት ወደ ቤት ይመለሳል፤ የልጁም ፊት በደስታ ይሞላል።",
+    "subtitle_en": "At last, father returns home, and the child's face fills with joy.",
+    "music_cue": "Music gradually becomes warmer and more hopeful."
+  },
+  {
+    "shot_id": "scene_06",
+    "character_ids": [
+      "father",
+      "mother",
+      "child"
+    ],
+    "seed": 4206,
+    "motion_type": "gentle_drift",
+    "duration_seconds": 7,
+    "purpose": "Gather the reunited family around the traditional coffee table as mother serves coffee.",
+    "image_prompt": "The same fictional Ethiopian father, mother, and child sitting together around a small traditional coffee table in their cozy home. The mother serves coffee from the jebena while the father and child smile warmly. Traditional Ethiopian coffee ceremony details, warm cinematic lighting, consistent character appearance.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Gather the reunited family around the traditional coffee table as mother serves coffee.\n\nOriginal image prompt: The same fictional Ethiopian father, mother, and child sitting together around a small traditional coffee table in their cozy home. The mother serves coffee from the jebena while the father and child smile warmly. Traditional Ethiopian coffee ceremony details, warm cinematic lighting, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Slow gentle camera drift around the table as the mother pours coffee into small cups.",
+    "narration": "በዚያ ቅጽበት ሁሉም ነገር ይረሳል።",
+    "subtitle_en": "In that moment, everything else fades away.",
+    "music_cue": "Warm emotional instrumental theme swells softly."
+  },
+  {
+    "shot_id": "scene_07",
+    "character_ids": [
+      "father",
+      "mother",
+      "child"
+    ],
+    "seed": 4207,
+    "motion_type": "pan_left",
+    "duration_seconds": 9,
+    "purpose": "Show the family sharing conversation and warmth as the day's fatigue disappears.",
+    "image_prompt": "Medium close-up of the same fictional Ethiopian father smiling as the child happily talks with both parents over cups of traditional coffee in their glowing living room. Intimate family atmosphere, rich earthy colors, consistent character appearance.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Show the family sharing conversation and warmth as the day's fatigue disappears.\n\nOriginal image prompt: Medium close-up of the same fictional Ethiopian father smiling as the child happily talks with both parents over cups of traditional coffee in their glowing living room. Intimate family atmosphere, rich earthy colors, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Gentle camera movement across the smiling family as they exchange warm glances and enjoy coffee together.",
+    "narration": "ድካም፣ ጭንቀትና የቀኑ ሥራ ሁሉ ይቀራሉ፤ ቤተሰብ ግን አብሮ ይሆናል።",
+    "subtitle_en": "Fatigue, worry, and the day's work fall away, and the family stays together.",
+    "music_cue": "Warm emotional instrumental theme reaches its gentle peak."
+  },
+  {
+    "shot_id": "scene_08",
+    "character_ids": [
+      "father",
+      "mother",
+      "child"
+    ],
+    "seed": 4208,
+    "motion_type": "zoom_out",
+    "duration_seconds": 9,
+    "purpose": "Deliver the central message through a peaceful final family moment.",
+    "image_prompt": "A beautiful cinematic close-up of the same fictional Ethiopian family sitting close together after their coffee ceremony. The child smiles between both parents. Warm soft light, intimate expressions, peaceful atmosphere, consistent character appearance, composition with clean space for a closing title.",
+    "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Deliver the central message through a peaceful final family moment.\n\nOriginal image prompt: A beautiful cinematic close-up of the same fictional Ethiopian family sitting close together after their coffee ceremony. The child smiles between both parents. Warm soft light, intimate expressions, peaceful atmosphere, consistent character appearance, composition with clean space for a closing title.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+    "motion_prompt": "Slow gentle zoom out as the family shares a peaceful moment. Fade gradually to black.",
+    "narration": "ምክንያቱም ቤተሰብ ማለት አብሮ መኖር ብቻ ሳይሆን፣ እርስ በርስ ጊዜ መስጠት ነው።",
+    "subtitle_en": "Because family is not only living together, it is giving time to one another.",
+    "music_cue": "Music gently fades out, leaving a peaceful emotional ending."
+  }
+]

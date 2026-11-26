@@ -1,0 +1,16 @@
+{
+  "shot_id": "scene_02",
+  "character_ids": [
+    "child"
+  ],
+  "seed": 4202,
+  "motion_type": "push_in",
+  "duration_seconds": 9,
+  "purpose": "Show the child's anticipation while waiting by the window for the father.",
+  "image_prompt": "The same fictional Ethiopian child, around eight years old, wearing a yellow shirt, looking through the window of the same family home toward the street at sunset. A quiet expression of anticipation. Warm cinematic lighting, consistent character design.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Show the child's anticipation while waiting by the window for the father.\n\nOriginal image prompt: The same fictional Ethiopian child, around eight years old, wearing a yellow shirt, looking through the window of the same family home toward the street at sunset. A quiet expression of anticipation. Warm cinematic lighting, consistent character design.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Slow camera movement toward the child's face as the child looks outside and waits.",
+  "narration": "ቀኑ ሲያልቅ ሁላችንም አንድ የምንጠብቀው ነገር አለ፤ የምንወዳቸውን ሰዎች ማግኘት።",
+  "subtitle_en": "When the day ends, we all wait for one thing: to be with those we love.",
+  "music_cue": "Soft piano and gentle traditional string textures continue."
+}

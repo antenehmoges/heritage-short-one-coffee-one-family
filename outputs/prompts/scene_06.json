@@ -1,0 +1,18 @@
+{
+  "shot_id": "scene_06",
+  "character_ids": [
+    "father",
+    "mother",
+    "child"
+  ],
+  "seed": 4206,
+  "motion_type": "gentle_drift",
+  "duration_seconds": 7,
+  "purpose": "Gather the reunited family around the traditional coffee table as mother serves coffee.",
+  "image_prompt": "The same fictional Ethiopian father, mother, and child sitting together around a small traditional coffee table in their cozy home. The mother serves coffee from the jebena while the father and child smile warmly. Traditional Ethiopian coffee ceremony details, warm cinematic lighting, consistent character appearance.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Gather the reunited family around the traditional coffee table as mother serves coffee.\n\nOriginal image prompt: The same fictional Ethiopian father, mother, and child sitting together around a small traditional coffee table in their cozy home. The mother serves coffee from the jebena while the father and child smile warmly. Traditional Ethiopian coffee ceremony details, warm cinematic lighting, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Slow gentle camera drift around the table as the mother pours coffee into small cups.",
+  "narration": "በዚያ ቅጽበት ሁሉም ነገር ይረሳል።",
+  "subtitle_en": "In that moment, everything else fades away.",
+  "music_cue": "Warm emotional instrumental theme swells softly."
+}

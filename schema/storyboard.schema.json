@@ -1,0 +1,194 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Heritage Short Storyboard",
+  "description": "Validation rules for the One Coffee, One Family film.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "language",
+    "target_duration_seconds",
+    "aspect_ratios",
+    "visual_style",
+    "characters",
+    "shots"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "const": "am"
+    },
+    "target_duration_seconds": {
+      "type": "integer",
+      "minimum": 60,
+      "maximum": 90
+    },
+    "aspect_ratios": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["9:16", "16:9"]
+      }
+    },
+    "default_seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "video_mode": {
+      "type": "string",
+      "enum": ["auto", "ken_burns", "wan22"]
+    },
+    "narration_style": {
+      "type": "string",
+      "minLength": 3
+    },
+    "score": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["caption", "bpm", "key"],
+      "properties": {
+        "caption": {
+          "type": "string",
+          "minLength": 10
+        },
+        "bpm": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 240
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selected_candidate": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["duration_seconds", "title", "subtitle"],
+      "properties": {
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 6
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subtitle": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "visual_style": {
+      "type": "string",
+      "minLength": 10
+    },
+    "characters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "character_ids",
+          "duration_seconds",
+          "purpose",
+          "image_prompt",
+          "motion_prompt",
+          "narration",
+          "subtitle_en",
+          "music_cue"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "character_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "seed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "motion_type": {
+            "type": "string",
+            "enum": ["push_in", "zoom_out", "pan_right", "pan_left", "gentle_drift", "static"]
+          },
+          "duration_seconds": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 5
+          },
+          "image_prompt": {
+            "type": "string",
+            "minLength": 10
+          },
+          "motion_prompt": {
+            "type": "string",
+            "minLength": 5
+          },
+          "narration": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subtitle_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "music_cue": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

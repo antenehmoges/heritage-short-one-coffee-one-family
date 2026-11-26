@@ -1,0 +1,18 @@
+{
+  "shot_id": "scene_05",
+  "character_ids": [
+    "father",
+    "mother",
+    "child"
+  ],
+  "seed": 4205,
+  "motion_type": "push_in",
+  "duration_seconds": 8,
+  "purpose": "Create the emotional turning point when the father returns home.",
+  "image_prompt": "The same fictional Ethiopian father with short black hair and a neatly trimmed beard arrives at the doorway of the family home wearing a light-colored shirt and dark trousers. His child runs toward him with excitement. The mother smiles warmly in the background. Golden indoor lighting, emotional cinematic composition, consistent characters.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Create the emotional turning point when the father returns home.\n\nOriginal image prompt: The same fictional Ethiopian father with short black hair and a neatly trimmed beard arrives at the doorway of the family home wearing a light-colored shirt and dark trousers. His child runs toward him with excitement. The mother smiles warmly in the background. Golden indoor lighting, emotional cinematic composition, consistent characters.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "The child runs toward the father and embraces him. The camera gently moves closer to capture their reunion.",
+  "narration": "በመጨረሻ አባት ወደ ቤት ይመለሳል፤ የልጁም ፊት በደስታ ይሞላል።",
+  "subtitle_en": "At last, father returns home, and the child's face fills with joy.",
+  "music_cue": "Music gradually becomes warmer and more hopeful."
+}

@@ -1,0 +1,18 @@
+{
+  "shot_id": "scene_07",
+  "character_ids": [
+    "father",
+    "mother",
+    "child"
+  ],
+  "seed": 4207,
+  "motion_type": "pan_left",
+  "duration_seconds": 9,
+  "purpose": "Show the family sharing conversation and warmth as the day's fatigue disappears.",
+  "image_prompt": "Medium close-up of the same fictional Ethiopian father smiling as the child happily talks with both parents over cups of traditional coffee in their glowing living room. Intimate family atmosphere, rich earthy colors, consistent character appearance.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nfather: A fictional Ethiopian father in his late thirties, short black hair, neatly trimmed beard, wearing a simple light-colored shirt and dark trousers.\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\nchild: A fictional Ethiopian child around eight years old, short curly black hair, wearing a simple yellow shirt and dark trousers.\n\nShot purpose: Show the family sharing conversation and warmth as the day's fatigue disappears.\n\nOriginal image prompt: Medium close-up of the same fictional Ethiopian father smiling as the child happily talks with both parents over cups of traditional coffee in their glowing living room. Intimate family atmosphere, rich earthy colors, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Gentle camera movement across the smiling family as they exchange warm glances and enjoy coffee together.",
+  "narration": "ድካም፣ ጭንቀትና የቀኑ ሥራ ሁሉ ይቀራሉ፤ ቤተሰብ ግን አብሮ ይሆናል።",
+  "subtitle_en": "Fatigue, worry, and the day's work fall away, and the family stays together.",
+  "music_cue": "Warm emotional instrumental theme reaches its gentle peak."
+}

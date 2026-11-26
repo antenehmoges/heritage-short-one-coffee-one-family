@@ -1,0 +1,16 @@
+{
+  "shot_id": "scene_03",
+  "character_ids": [
+    "mother"
+  ],
+  "seed": 4203,
+  "motion_type": "pan_left",
+  "duration_seconds": 6,
+  "purpose": "Show the mother preparing coffee in a jebena as an expression of love and family tradition.",
+  "image_prompt": "The same fictional Ethiopian mother in a white habesha kemis and netela carefully preparing traditional Ethiopian coffee in a jebena. Small coffee cups are arranged on a traditional serving tray. Warm home interior, subtle coffee steam, cinematic close-up, consistent character appearance.",
+  "final_image_prompt": "Visual style: Cinematic, warm Ethiopian home atmosphere, realistic but gently stylized characters, soft golden-hour lighting, natural expressions, consistent character appearance, rich earthy colors, emotional storytelling.\n\nCharacter references:\nmother: A fictional Ethiopian mother in her mid-thirties, wearing a traditional elegant white habesha kemis with a subtle woven border and a netela.\n\nShot purpose: Show the mother preparing coffee in a jebena as an expression of love and family tradition.\n\nOriginal image prompt: The same fictional Ethiopian mother in a white habesha kemis and netela carefully preparing traditional Ethiopian coffee in a jebena. Small coffee cups are arranged on a traditional serving tray. Warm home interior, subtle coffee steam, cinematic close-up, consistent character appearance.\n\nCreate a cinematic composition with appropriate camera framing, balanced visual composition, realistic lighting, detailed environment, and consistent character appearance. Preserve the specified visual style. Do not add text, subtitles, or watermarks.",
+  "motion_prompt": "Gentle camera pan across the coffee cups toward the mother pouring coffee, with steam rising naturally.",
+  "narration": "እናት ቡናውን ታዘጋጃለች፤",
+  "subtitle_en": "Mother carefully prepares the traditional coffee,",
+  "music_cue": "Introduce a soft traditional Ethiopian instrumental texture."
+}

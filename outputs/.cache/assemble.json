@@ -1,0 +1,12 @@
+{
+  "radio-cut_bundle": {
+    "hash": "c8e9fd8afeadcdbe76caa1a5eac3c5d858580d59dfa9e7f6ed4ef08b3467ad03",
+    "output": "outputs\\video\\radio_cut_16x9.mp4",
+    "updated_at": "2026-11-26T18:01:36.338624+00:00"
+  },
+  "final_bundle": {
+    "hash": "c2f9ef2223e24b451367c077ffb2acb7c09a1dd8385746ec7b1768585f3fd24b",
+    "output": "outputs\\video\\final_16x9.mp4",
+    "updated_at": "2026-11-26T18:18:36.446630+00:00"
+  }
+}
